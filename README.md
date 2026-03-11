@@ -1,4 +1,4 @@
-# My Python Package Template
+# Python Package Template
 
 A template repo that has some sensible defaults in setting up a python package for others to use.
 
@@ -7,7 +7,7 @@ A template repo that has some sensible defaults in setting up a python package f
 To install the package within your environment call:
 
 ```
-pip install git+https://github.com/jamesgopsill/my_package.git#egg=gtr
+pip install git+https://github.com/jamesgopsill/py_package_template.git#egg=gtr
 ```
 
 ## Development
