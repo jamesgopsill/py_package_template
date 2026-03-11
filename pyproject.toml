@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling", "hatch-requirements-txt"]
+build-backend = "hatchling.build"
+
+[project]
+name = "my_package"
+version = "0.0.1"
+authors = [
+  { name="James Gopsill" },
+]
+description = "A example package with unit testing, examples and GitHub actions."
+readme = "README.md"
+license = "MIT"
+dynamic = ["dependencies"]
+
+[tool.hatch.metadata.hooks.requirements_txt]
+files = ["requirements.txt"]
